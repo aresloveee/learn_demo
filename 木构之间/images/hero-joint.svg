@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420">
+  <defs>
+    <linearGradient id="wood-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edcb8d"/>
+      <stop offset="1" stop-color="#bd7f48"/>
+    </linearGradient>
+    <linearGradient id="wood-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfae6d"/>
+      <stop offset="1" stop-color="#9d6339"/>
+    </linearGradient>
+  </defs>
+  <!-- 淡色辅助线 -->
+  <g fill="none" stroke="#1f4b44" stroke-width="1" opacity=".2">
+    <circle cx="310" cy="210" r="154" stroke-dasharray="3 8"/>
+    <path d="M38 70h32M38 70v32M582 350h-32M582 350v-32"/>
+  </g>
+  <!-- 左件：卯口 -->
+  <path d="M70 128H345V200L280 177V243L345 220V292H70Z" fill="url(#wood-a)" stroke="#563421" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke="#855232" stroke-width="2" opacity=".38" stroke-linecap="round">
+    <path d="M86 151c55-8 104 5 161-2M82 175c51-5 104 3 148-1M88 247c47-7 105 3 150-1M86 269c55-5 110 3 163-1"/>
+  </g>
+  <path d="M73 132H340" stroke="#ffe1a6" stroke-width="2" opacity=".55"/>
+  <!-- 右件：燕尾榫头，已合拢 -->
+  <path d="M495 128H530V292H495V220L420 243V177L495 200Z" fill="url(#wood-b)" stroke="#563421" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke="#7a482b" stroke-width="2" opacity=".38" stroke-linecap="round">
+    <path d="M444 188c24-5 46 3 74-2M446 225c20-4 40 1 62-1M422 151c32-5 56 3 96-2M424 270c28-4 58 3 95-1"/>
+  </g>
+  <path d="M498 132H526" stroke="#ffe1a6" stroke-width="2" opacity=".55"/>
+  <!-- 两种木色之间的严丝合缝 -->
+  <path d="M345 200L280 177V243L345 220" fill="none" stroke="#5d3925" stroke-width="2" opacity=".55"/>
+  <!-- 小标签 -->
+  <text x="76" y="334" fill="#3d514b" font-size="16" font-family="Microsoft YaHei, sans-serif">左件 · 凿卯眼（凹）</text>
+  <text x="530" y="334" fill="#3d514b" font-size="16" font-family="Microsoft YaHei, sans-serif" text-anchor="end">右件 · 留榫头（凸）</text>
+  <g fill="none" stroke="#b44a32" stroke-width="2.5" stroke-linecap="round">
+    <path d="M48 210h22m-9-7l9 7-9 7M561 210h22m-9-7l9 7-9 7"/>
+  </g>
+</svg>

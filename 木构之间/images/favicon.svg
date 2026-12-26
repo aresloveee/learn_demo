@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="5" fill="#1f4b44"/>
+  <rect x="11" y="11" width="42" height="42" fill="none" stroke="#d7a25e" stroke-width="2"/>
+  <text x="32" y="45" text-anchor="middle" font-size="36" font-family="KaiTi, serif" fill="#f8f4e8">木</text>
+</svg>

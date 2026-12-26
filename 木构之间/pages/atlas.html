@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>榫卯图鉴｜木构之间</title>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="木构之间 首页">
+        <span class="brand__seal" aria-hidden="true">木</span>
+        <span class="brand__name">木构之间</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="atlas.html" aria-current="page">榫卯图鉴</a>
+        <a href="basics.html">木构小识</a>
+        <a href="quiz.html">文化小测</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container page-hero__row">
+        <div>
+          <p class="eyebrow">图鉴 · 认一认榫卯</p>
+          <h1 id="page-title">榫卯<em>图鉴</em></h1>
+        </div>
+        <p class="page-hero__lead">六种常见榫卯，六种让木头彼此相扣的办法。搜一搜名字或用途，也可以按连接方式慢慢看。</p>
+      </div>
+    </section>
+
+    <section class="atlas" aria-label="榫卯检索与列表">
+      <div class="container">
+        <div class="atlas-tools">
+          <div class="search-box">
+            <label for="searchInput">搜一搜</label>
+            <input id="searchInput" type="search" placeholder="如：燕尾、箱柜、转角、圆材" autocomplete="off">
+          </div>
+          <div class="filter-chips" role="group" aria-label="按连接方式筛选">
+            <button class="filter-chip" type="button" data-category="all" aria-pressed="true">全部</button>
+            <button class="filter-chip" type="button" data-category="interlock" aria-pressed="false">抗拉互锁</button>
+            <button class="filter-chip" type="button" data-category="corner" aria-pressed="false">转角交接</button>
+            <button class="filter-chip" type="button" data-category="lap" aria-pressed="false">搭接接长</button>
+          </div>
+        </div>
+
+        <div class="result-bar">
+          <p id="resultCount" role="status" aria-live="polite">共 6 件榫卯</p>
+          <p>点开卡片，看看它常用在哪里、靠什么受力。</p>
+        </div>
+
+        <div class="joint-grid" id="jointGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <span class="empty-state__mark" aria-hidden="true">寻</span>
+          <h2>没有找到相符的榫卯。</h2>
+          <p>换一个短一点的词，或把类型放宽，再来找找看。</p>
+          <button class="btn btn--line btn--small" id="resetBtn" type="button">清除搜索与筛选</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 详情弹窗：原生 dialog，支持 Esc、点遮罩关闭 -->
+  <dialog class="joint-dialog" id="jointDialog" aria-labelledby="dialogName">
+    <div class="dialog__body">
+      <button class="dialog__close" id="dialogClose" type="button" aria-label="关闭详情">×</button>
+      <p class="dialog__cat" id="dialogCategory">抗拉互锁</p>
+      <h2 id="dialogName">燕尾榫</h2>
+      <p class="dialog__alias" id="dialogAlias">又称：燕尾接合</p>
+      <p class="dialog__tagline" id="dialogTagline">越拉，越紧。</p>
+      <p class="dialog__summary" id="dialogSummary"></p>
+      <dl class="dialog__facts">
+        <div><dt>常见于</dt><dd id="dialogPlace"></dd></div>
+        <div><dt>怎样受力</dt><dd id="dialogPrinciple"></dd></div>
+        <div><dt>匠作小记</dt><dd class="dialog__note" id="dialogNote"></dd></div>
+      </dl>
+      <div class="dialog__footer">
+        <button class="btn btn--primary btn--small" id="dialogOk" type="button">明白了</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="../index.html">首页</a>
+        <a href="atlas.html">榫卯图鉴</a>
+        <a href="basics.html">木构小识</a>
+        <a href="quiz.html">文化小测</a>
+      </nav>
+      <p class="copyright">© 2026 木构之间</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/atlas.js"></script>
+</body>
+</html>

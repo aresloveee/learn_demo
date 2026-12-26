@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410">
+  <rect width="680" height="410" fill="#f8f5eb"/>
+  <circle cx="340" cy="178" r="148" fill="none" stroke="#1f4b44" stroke-width="1" opacity=".12"/>
+  <!-- 屋顶 -->
+  <path d="M196 75H484C524 99 577 145 625 193Q606 209 550 207H130Q74 209 55 193C103 145 156 99 196 75Z" fill="#255750" stroke="#123c37" stroke-width="3"/>
+  <path d="M195 75H485" stroke="#d7a25e" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="#8bb4a6" stroke-width="1.5" opacity=".55">
+    <path d="M222 84Q187 144 150 205M258 82Q230 145 202 205M295 81Q280 145 266 205M340 80V205M385 81Q400 145 414 205M422 82Q450 145 478 205M458 84Q493 144 530 205"/>
+  </g>
+  <!-- 斗拱层 -->
+  <g fill="#d7a15b" stroke="#5a3925" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M109 217h24v11h-24zm-10-6h44v8h-44zm8-8h28v6h-28z"/>
+    <path d="M328 217h24v11h-24zm-10-6h44v8h-44zm8-8h28v6h-28z"/>
+    <path d="M547 217h24v11h-24zm-10-6h44v8h-44zm8-8h28v6h-28z"/>
+  </g>
+  <!-- 额枋与立柱 -->
+  <rect x="91" y="229" width="498" height="21" rx="2" fill="#bb824f" stroke="#5a3925" stroke-width="2"/>
+  <g fill="#b66d4e" stroke="#5a3925" stroke-width="2">
+    <rect x="112" y="244" width="25" height="112" rx="3"/>
+    <rect x="236" y="244" width="25" height="112" rx="3"/>
+    <rect x="337" y="244" width="25" height="112" rx="3"/>
+    <rect x="438" y="244" width="25" height="112" rx="3"/>
+    <rect x="544" y="244" width="25" height="112" rx="3"/>
+  </g>
+  <!-- 墙与格窗 -->
+  <g fill="#e3d7be" stroke="#72533c" stroke-width="1.7">
+    <rect x="143" y="246" width="87" height="105"/>
+    <rect x="267" y="246" width="64" height="105"/>
+    <rect x="368" y="246" width="64" height="105"/>
+    <rect x="469" y="246" width="69" height="105"/>
+  </g>
+  <g fill="none" stroke="#76523a" stroke-width="1.6">
+    <rect x="153" y="260" width="67" height="46"/><path d="M153 283h67M175 260v46M198 260v46"/>
+    <rect x="153" y="314" width="67" height="26"/>
+    <rect x="278" y="260" width="42" height="80"/><path d="M299 260v80M278 300h42"/>
+    <rect x="379" y="260" width="42" height="80"/><path d="M400 260v80M379 300h42"/>
+    <rect x="480" y="260" width="48" height="46"/><path d="M480 283h48M498 260v46M513 260v46"/>
+    <rect x="480" y="314" width="48" height="26"/>
+  </g>
+  <!-- 台基 -->
+  <path d="M67 356H613V376H67Z" fill="#c6d1c2" stroke="#38574e" stroke-width="2"/>
+  <path d="M86 376H594V389H86Z" fill="#adc0b4" stroke="#38574e" stroke-width="2"/>
+  <path d="M292 389H388V402H292Z" fill="#d7dfd0" stroke="#38574e" stroke-width="2"/>
+  <!-- 标注 -->
+  <g fill="#1f4b44" font-size="15" font-family="Microsoft YaHei, sans-serif">
+    <text x="340" y="45" text-anchor="middle">① 屋顶</text>
+    <text x="18" y="229">② 斗拱</text>
+    <text x="672" y="229" text-anchor="end">③ 梁枋</text>
+    <text x="18" y="311">④ 立柱</text>
+    <text x="672" y="311" text-anchor="end">⑤ 围护墙</text>
+    <text x="672" y="372" text-anchor="end">⑥ 台基</text>
+  </g>
+</svg>
